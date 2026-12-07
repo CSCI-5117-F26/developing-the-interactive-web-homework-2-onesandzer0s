@@ -1,22 +1,24 @@
-# TODO.md
+# CSCI 5117 Fall 2026 -- Module 2 Homework
 
-A personal to-do manager with a Windows 95-inspired desktop interface. Built
-with SvelteKit, Better Auth, and MongoDB.
 
-## Run locally
+Instructions can be [found on canvas](https://canvas.umn.edu/courses/579310/pages/homework-2)
 
-1. Install Node.js and MongoDB, or use a MongoDB Atlas connection string.
-2. Copy `.env.example` to `.env` and set `MONGODB_URI`, public
-   `BETTER_AUTH_URL`, and private `BETTER_AUTH_SECRET` with at least 32 random characters.
-3. Run `npm install` and `npm run dev`.
+Please fill out all of the following sections to help us grade your submission:
 
-TODO.md supports email/password registration and sign-in. To-do records are
-stored in MongoDB and scoped to the signed-in user.
+## Student (to be completed individually)
 
-Categories can be created and removed from `/todos`. Each category has active
-and completed filtered views, and tasks can be assigned a category from their
-detail page. Removing a category leaves its tasks intact and clears their
-category assignment.
+* First Last, x500@umn.edu
 
-Run `npm run check` for Svelte and TypeScript diagnostics, or `npm run build`
-for a production build.
+## Link to Site
+
+<https://fucking-with-svelte.vercel.app/>
+
+## Challenge Task
+
+* I started the challenge task: [yes]
+* I completed the challenge task: [yes]
+
+
+## Any Extra Notes?
+
+I used AI for styling, and styling only. I did not use it for anything else. The code is all over the place, as I asked a group member for help. This was also before I learned about component libraries, where I would have just done that instead.
