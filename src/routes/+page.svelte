@@ -272,30 +272,6 @@
 		opacity: 0.7;
 	}
 
-	:global(.auth0-button) {
-		width: 100%;
-		background: #f0f0f0;
-	}
-
-	:global(.auth0-mark) {
-		display: grid;
-		width: 21px;
-		height: 21px;
-		place-items: center;
-		border-radius: 50%;
-		background: #eb5424;
-		color: white;
-		font-size: 17px;
-		font-weight: 700;
-	}
-
-	:global(.sso-note) {
-		margin: 0;
-		color: #444;
-		font-size: 11px;
-		line-height: 1.5;
-	}
-
 	:global(.or-divider) {
 		display: flex;
 		align-items: center;

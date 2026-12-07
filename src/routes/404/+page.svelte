@@ -10,7 +10,6 @@
 	<div class="not-found-content">
 		<div class="error-icon" aria-hidden="true">?</div>
 		<div>
-			<p class="eyebrow">ERROR 404</p>
 			<h1>This page isn’t here.</h1>
 			<p>The page may have moved, or it may never have existed.</p>
 			<a class="retro-button primary-button" href="/todos">Return to my list</a>

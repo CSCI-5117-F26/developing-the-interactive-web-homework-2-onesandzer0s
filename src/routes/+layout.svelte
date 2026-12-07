@@ -73,7 +73,6 @@
 		min-height: 100vh;
 		padding: 26px 26px 62px;
 		background-color: #008080;
-		background-image: radial-gradient(#ffffff13 1px, transparent 1px);
 		background-position: 0 0;
 		background-size: 4px 4px;
 	}
