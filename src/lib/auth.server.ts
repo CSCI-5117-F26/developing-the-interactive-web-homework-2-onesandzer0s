@@ -6,22 +6,21 @@ import { getRequestEvent } from "$app/server";
 import { BETTER_AUTH_SECRET } from "$app/env/private";
 import { BETTER_AUTH_URL } from "$app/env/public";
 
-export const auth = betterAuth({
+export const auth = betterAuth( {
   baseURL: BETTER_AUTH_URL,
   secret: BETTER_AUTH_SECRET,
-  database:mongodbAdapter(db, {
-    client:mongo_client,
-  }),
-
+  database: mongodbAdapter( db, {
+    client: mongo_client,
+  } ),
   advanced: {
     database: {
       joins: true,
     },
   },
 
-  plugins: [sveltekitCookies(getRequestEvent)],
+  plugins: [ sveltekitCookies( getRequestEvent ) ],
 
-  emailAndPassword: { 
-    enabled: true, 
+  emailAndPassword: {
+    enabled: true,
   }
-});
+} );

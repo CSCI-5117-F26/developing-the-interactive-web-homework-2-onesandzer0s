@@ -6,7 +6,7 @@ with SvelteKit, Better Auth, and MongoDB.
 ## Run locally
 
 1. Install Node.js and MongoDB, or use a MongoDB Atlas connection string.
-2. Copy `.env.example` to `.env` and set `MONGO_MONGODB_URI`, public
+2. Copy `.env.example` to `.env` and set `MONGODB_URI`, public
    `BETTER_AUTH_URL`, and private `BETTER_AUTH_SECRET` with at least 32 random characters.
 3. Run `npm install` and `npm run dev`.
 
