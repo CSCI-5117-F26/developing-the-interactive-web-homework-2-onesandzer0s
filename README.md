@@ -1,54 +1,22 @@
-# sv
+# TODO.md
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+A personal to-do manager with a Windows 95-inspired desktop interface. Built
+with SvelteKit, Better Auth, and MongoDB.
 
-## Creating a project
+## Run locally
 
-If you're seeing this, you've probably already done this step. Congrats!
+1. Install Node.js and MongoDB, or use a MongoDB Atlas connection string.
+2. Copy `.env.example` to `.env` and set `MONGO_MONGODB_URI`, public
+   `BETTER_AUTH_URL`, and private `BETTER_AUTH_SECRET` with at least 32 random characters.
+3. Run `npm install` and `npm run dev`.
 
-```sh
-# create a new project
-npx sv create my-app
-```
+TODO.md supports email/password registration and sign-in. To-do records are
+stored in MongoDB and scoped to the signed-in user.
 
-To recreate this project with the same configuration:
+Categories can be created and removed from `/todos`. Each category has active
+and completed filtered views, and tasks can be assigned a category from their
+detail page. Removing a category leaves its tasks intact and clears their
+category assignment.
 
-```sh
-# recreate this project
-npx sv@1.7.1 create --template minimal --types ts --add sveltekit-adapter="adapter:auto" better-auth="demo:password" drizzle="database:sqlite+sqlite:libsql" --install npm Homework2
-```
-
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
+Run `npm run check` for Svelte and TypeScript diagnostics, or `npm run build`
+for a production build.
